@@ -3,6 +3,7 @@
 import { useState } from "react"
 import NovaTarefa from "./NovaTarefa"
 import { useContadorDeTarefas } from "@/hooks/useContadorDeTarefas"
+import styles from "./TarefasContainer.module.css"
 
 type Tarefa = {
   id: number
@@ -35,14 +36,15 @@ export default function TarefasContainer({ tarefasIniciais }: Props) {
 
   return (
     <div>
-      <p>Total de tarefas: {total}</p>
+     
 
       <NovaTarefa onAdicionar={handleAdicionarTarefa} />
 
       <ul>
         {tarefas.map((tarefa) => (
-          <li key={tarefa.id}>{tarefa.titulo}</li>
+          <li className={styles.li} key={tarefa.id}>{tarefa.titulo}</li>
         ))}
+         <p className={styles.p}>Total de tarefas: {total}</p>
       </ul>
     </div>
   )

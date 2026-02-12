@@ -1,12 +1,4 @@
-.h2 {
-  text-align: center;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-
-}
-
-.form_novaTarefa {
+.form{
   display: flex;
   gap: 4px;
   flex-direction: column;
@@ -14,10 +6,11 @@
   margin-bottom: 1rem;
   align-items: center;
   justify-content: center;
-  
+
 }
 
-.form_novaTarefa input{
+
+.input{
   padding: 0.5rem;
   width: 100%;
   max-width: 400px;
@@ -25,7 +18,7 @@
   border-radius: 4px;
 }
 
-.form_novaTarefa button{
+.button{
   padding: 0.5rem;
   width: 100%;
   max-width: 400px;

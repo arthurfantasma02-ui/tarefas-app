@@ -2,6 +2,8 @@
 
 import { useState } from "react"
 
+import styles from "./NovaTarefa.module.css"
+
 type Props = {
   onAdicionar: (titulo: string) => void
 }
@@ -19,13 +21,15 @@ export default function NovaTarefa({ onAdicionar }: Props) {
   }
 
   return (
-    <form onSubmit={handleSubmit}>
-      <input
+    <form className={styles.form} onSubmit={handleSubmit}>
+      <input 
+        className={styles.input}
+        type="text"
         value={titulo}
         onChange={(e) => setTitulo(e.target.value)}
         placeholder="Digite uma tarefa"
       />
-      <button type="submit">Adicionar</button>
+      <button className={styles.button} type="submit">Adicionar</button>
     </form>
   )
 }
