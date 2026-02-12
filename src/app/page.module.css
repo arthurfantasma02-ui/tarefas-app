@@ -139,3 +139,28 @@ a.secondary {
     --button-secondary-border: #1a1a1a;
   }
 }
+
+.h1 {
+  font-size: 3rem;
+  margin-bottom: 1px;
+  text-align: center;;
+  padding: 2rem;
+
+}
+
+.ul{
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  gap: 2rem;
+}
